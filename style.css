@@ -1,0 +1,8 @@
+body{margin:0;background:#fff3d6;color:#232042;font:18px/1.6 system-ui,'Noto Sans',sans-serif}
+header{background:#232042;color:#ffc93c;padding:28px 20px;text-align:center}
+header a{color:#ffc93c;text-decoration:none;font-weight:800;font-size:28px}
+main{max-width:720px;margin:0 auto;padding:24px 20px 60px}
+h1{color:#232042;border-bottom:4px solid #6cbf4b;padding-bottom:8px}
+h2{color:#232042;margin-top:32px}
+a{color:#2f6b1e}
+footer{text-align:center;font-size:14px;color:#6b6680;padding:20px}
